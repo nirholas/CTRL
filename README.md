@@ -1,18 +1,19 @@
+# CTRL
 
-
-CTRL is a web system designed for any modern device with a browser. CTRL apps can perform complex tasks more easily than native apps by simulating an abstract virtual system within the browser. 
+CTRL is a web desktop that runs in your browser and lets apps do complex tasks by simulating a virtual system, with its own file system, permissions and themes. It is built in plain HTML, vanilla JavaScript and CSS, stores everything on your device, and works on phones, tablets and desktops.
 
 CTRL is a collection of features, including apps, themes, permission systems, and styling standards. CTRL acts as a filesystem access layer and gives exactly what the apps need, no more-no less.
 
 ## Key features
-- CTRL is a **mobile friendly**, **fully local and offline** web system with a **web desktop** packaged as a PWA.
+- CTRL is a **mobile friendly**, **local-first** web system with a **web desktop** packaged as a PWA.
+- **Offline mode is opt-in.** Choose "Turn on offline mode?" in CTRL and it saves a copy of itself (about 5 MB) in your browser through a service worker (`sw.js`).
 - CTRL's source is available in this repository (see the [LICENSE](LICENSE) file for terms).
-- It has a codebase built entirely on pure **HTML, vanilla JavaScript, and CSS** making it very reliable and private, as it can function fully offline, thanks to its local-first nature.
-- A suite of default applications to ease your work. There's also a store where you can install even more applications!
+- The codebase is plain **HTML, vanilla JavaScript, and CSS**, with no build step and no framework.
+- Twelve default apps (the `defAppsList` in `script.js`, with sources in `appdata/`): Store, Files, Settings, Calculator, Text, Music Player, Camera, Time, Gallery, Browser, Studio and Copilot.
+- A store (`CTRL-Store/`) where you can install more applications and themes.
 - CTRL is designed for the user. The system focuses on giving a stable environment that a user needs. Maintaining simplicity and efficiency in UI. No flashy effects or extensive animations.
-## Run it.
-Hosting is being migrated, so `ctrl.best` is offline right now. Until the new host is live, run CTRL from the source in this repository: [github.com/nirholas/CTRL](https://github.com/nirholas/CTRL).
 
+## Run it
 CTRL is a static site with no build step. Clone the repo and serve the repository root over HTTP:
 
 ```bash
@@ -23,7 +24,9 @@ python3 -m http.server 8000
 
 Then open `http://localhost:8000`. A plain `file://` open will not work, because the service worker and the app store need an HTTP origin.
 
-> If you are on mobiles, CTRL Mobile Mode works well as a PWA. Learn How To Install [here](https://ctrl.gitbook.io/main/get-started/access-ctrl#installing-ctrl-as-an-app-in-chrome).
+The hosted copy is at [http://ctrl.best](http://ctrl.best). `https://ctrl.best` currently fails its certificate check (GitHub has not issued a certificate for the custom domain), so use the `http://` address or run it locally. The Store app fetches its catalog from `https://ctrl.best/CTRL-Store/db/v2.json` (see `appdata/store.html`), so it cannot list apps until that certificate is in place.
+
+If you are on mobile, CTRL Mobile Mode works well as a PWA. See [Access CTRL](docs/get-started/access-ctrl.md) for how to install it as an app.
 
 # Resources
 
@@ -31,11 +34,12 @@ Then open `http://localhost:8000`. A plain `file://` open will not work, because
 [![GitHub stars](https://img.shields.io/github/stars/nirholas/CTRL?style=flat&logo=github)](https://github.com/nirholas/CTRL/stargazers) [![Last commit](https://img.shields.io/github/last-commit/nirholas/CTRL?style=flat)](https://github.com/nirholas/CTRL/commits) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat)](https://github.com/nirholas/CTRL/pulls) [![AI agent friendly](https://img.shields.io/badge/AI%20agents-AGENTS.md%20%2B%20llms.txt-6d5dfc?style=flat)](https://github.com/nirholas/CTRL/blob/HEAD/AGENTS.md)
 <!-- /three.ws:badges -->
 
-- Read the documentation and help, [here](https://ctrl.gitbook.io/main).
+- Read the documentation and help in [`docs/`](docs/README.md).
 
 ## Making CTRL Apps
 Web development has never been this powerful. Find out more about CTRL app development. Here are some resources to help you do it:
-- [Documentation](https://ctrl.gitbook.io/main)
+- [Documentation](docs/README.md)
+- [Publish to the CTRL Store](docs/how-to/publish-to-ctrl-store.md)
 
 ## Let's Connect! 
 Follow [nich on X](https://x.com/nichxbt) to help develop CTRL and be a part of developing CTRL. 
@@ -43,7 +47,7 @@ Follow [nich on X](https://x.com/nichxbt) to help develop CTRL and be a part of 
 
 ## Documentation
 
-Full documentation site: **https://nirholas.github.io/CTRL/**
+Documentation site: **[http://ctrl.best/docs/](http://ctrl.best/docs/)**
 
 - [Getting started](docs/getting-started.md) covers install and first run.
 - [Examples](docs/examples.md) has copy-paste snippets.

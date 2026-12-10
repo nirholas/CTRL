@@ -1,8 +1,6 @@
 # CTRL examples
 
-CTRL is a web system designed for any modern device with a browser. CTRL apps can perform complex tasks more easily than native apps by simulating an abstract virtual system within the browser.
-
-## Example 1
+## Serve CTRL on your machine
 
 ```bash
 git clone https://github.com/nirholas/CTRL.git
@@ -10,5 +8,13 @@ cd CTRL
 python3 -m http.server 8000
 ```
 
+Then open `http://localhost:8000`.
 
-Every snippet above is taken from the [repository documentation](https://github.com/nirholas/CTRL#readme).
+## Check which default apps ship with CTRL
+
+```bash
+grep -A 13 'defAppsList = \[' script.js
+ls appdata
+```
+
+The first command prints the twelve default app names, and the second lists their source files.

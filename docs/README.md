@@ -8,7 +8,7 @@ CTRL is a web-based operating system containing an App Ecosystem powered by a co
 
 This documentation is written so that you can discover how CTRL works or how a system like this would work, specifically, making applications and using advanced customization features.
 
-CTRL is Open Source (GPL v3), but it does not merge pull requests
+CTRL's source is available in this repository. See the [LICENSE](../LICENSE) file for the terms.
 
 You can eventually create your dream web apps that utilize an increased set of features right in CTRL. It supports all modern devices. It has a fully self-contained ecosystem and a unique user experience.&#x20;
 
