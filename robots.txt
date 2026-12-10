@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: http://ctrl.best/sitemap.xml
+Sitemap: https://ctrl.best/sitemap.xml

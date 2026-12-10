@@ -24,7 +24,7 @@ python3 -m http.server 8000
 
 Then open `http://localhost:8000`. A plain `file://` open will not work, because the service worker and the app store need an HTTP origin.
 
-The hosted copy is at [http://ctrl.best](http://ctrl.best). `https://ctrl.best` currently fails its certificate check (GitHub has not issued a certificate for the custom domain), so use the `http://` address or run it locally. The Store app fetches its catalog from `https://ctrl.best/CTRL-Store/db/v2.json` (see `appdata/store.html`), so it cannot list apps until that certificate is in place.
+The hosted copy is at [https://ctrl.best](https://ctrl.best). The Store app fetches its catalog from `https://ctrl.best/CTRL-Store/db/v2.json` (see `appdata/store.html`), so it needs network access to that address even when you run CTRL locally.
 
 If you are on mobile, CTRL Mobile Mode works well as a PWA. See [Access CTRL](docs/get-started/access-ctrl.md) for how to install it as an app.
 
@@ -47,7 +47,7 @@ Follow [nich on X](https://x.com/nichxbt) to help develop CTRL and be a part of 
 
 ## Documentation
 
-Documentation site: **[http://ctrl.best/docs/](http://ctrl.best/docs/)**
+Documentation site: **[https://ctrl.best/docs/](https://ctrl.best/docs/)**
 
 - [Getting started](docs/getting-started.md) covers install and first run.
 - [Examples](docs/examples.md) has copy-paste snippets.

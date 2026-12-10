@@ -20,6 +20,6 @@ CTRL is a repository by nirholas, part of the three.ws ecosystem. Its source is 
 - [Source](https://github.com/nirholas/CTRL)
 - [Issues](https://github.com/nirholas/CTRL/issues)
 - [Discussions](https://github.com/nirholas/CTRL/discussions)
-- [Homepage](http://ctrl.best/) (HTTP only until a TLS certificate is issued for the domain)
+- [Homepage](https://ctrl.best/)
 - [three.ws](https://three.ws): the platform this is part of
 - [All repositories by nirholas](https://github.com/nirholas/nirholas#readme)

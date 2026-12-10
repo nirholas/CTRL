@@ -14,7 +14,7 @@ Open `http://localhost:8000`. Any static file server works, but CTRL must be ser
 
 ## Use the hosted copy
 
-The hosted copy is at [http://ctrl.best](http://ctrl.best). The `https://` address currently fails its certificate check, so use `http://`. See [Access CTRL](./get-started/access-ctrl.md) for installing it as an app on a phone.
+The hosted copy is at [https://ctrl.best](https://ctrl.best). See [Access CTRL](./get-started/access-ctrl.md) for installing it as an app on a phone.
 
 ## Turn on offline mode
 

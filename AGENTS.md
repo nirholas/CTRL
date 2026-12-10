@@ -6,7 +6,7 @@ Operating notes for AI coding agents (Claude Code, Codex, Cursor, Copilot and ot
 
 CTRL is a web desktop packaged as a PWA. Apps run inside a simulated virtual system (file system, permissions, themes) in the browser. It is plain HTML, vanilla JavaScript and CSS with no build step.
 
-- Homepage: http://ctrl.best (the `https://` address fails its certificate check until GitHub provisions one; GitHub Pages serves the repository root, and `CNAME` holds the domain)
+- Homepage: https://ctrl.best (GitHub Pages serves the repository root, and `CNAME` holds the domain)
 - Source: https://github.com/nirholas/CTRL
 - Primary language: HTML
 - License: all rights reserved, see the LICENSE file (GitHub shows it as Other)
