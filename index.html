@@ -65,13 +65,20 @@
 	<!--Google Icons-->
 	<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
 	<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-MSQVF245Z2"></script>
 <script>
+  // Global Privacy Control (Cal. Civ. Code §1798.135/.136, 11 CCR §7025):
+  // skip Google Analytics entirely when the browser sends an opt-out preference signal.
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+  if (navigator.globalPrivacyControl !== true) {
+    var gtagScript = document.createElement('script');
+    gtagScript.async = true;
+    gtagScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-MSQVF245Z2';
+    document.head.appendChild(gtagScript);
+    gtag('js', new Date());
 
-  gtag('config', 'G-MSQVF245Z2');
+    gtag('config', 'G-MSQVF245Z2');
+  }
 </script>
 
 </head>

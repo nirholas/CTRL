@@ -2637,6 +2637,8 @@
 		<div id="about" class="tabcontent">
 			<h2 style="margin-bottom: 3px;">ctrl OS <span style="font-weight: normal;">ctrl</span></h2>
 			<p style="margin-bottom: 1em;">Version 2.1</p>
+			<p id="gpc-notice" style="margin-bottom: 1em; display: none;">Opt-out preference signal honored</p>
+			<script>if (navigator.globalPrivacyControl === true) document.getElementById("gpc-notice").style.display = "block";</script>
 			<supportb>
 				<b>ctrl is Free.</b>
 				<p>Star the repo! It's Open Source:
